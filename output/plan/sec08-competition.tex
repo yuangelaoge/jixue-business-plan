@@ -1,0 +1,57 @@
+\section{竞争分析}
+
+\subsection{主要竞品}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries}p{2.6cm}p{3.4cm}YY}
+\toprule
+类型 & 代表产品 & 定价 & 与迹学的区别 \\ \midrule
+国内 AIGC 检测与查重 & 知网、维普、万方、PaperPass & 约 2 元/千字或 20 元/篇；部分平台提供每日免费次数 & 检测成品；按次收费；面向高校和个人 \\
+国际写作过程产品 & Turnitin Clarity、GPTZero、Grammarly Authorship & Turnitin 约 1.79–6.50 美元/学生/年；GPTZero 10–24.99 美元/月 & 面向海外高校和英文写作，未进入国内教培市场 \\
+AI 作文批改 & 批改网等 & 主要由学校采购 & 对成品评分，不记录写作过程 \\
+教培管理 SaaS & 小鹅通、校管家、乔拓云 & 约 1,799–25,800 元/年 & 用于排课和收费管理，不涉及写作过程 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{市场定位}
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=0.75cm,y=0.75cm]
+\fill[jxlight] (0,0) rectangle (14,9);
+\draw[-{Stealth},jxgray,line width=1pt] (0,0) -- (14.4,0) node[right,font=\small,text=jxgray]{};
+\draw[-{Stealth},jxgray,line width=1pt] (0,0) -- (0,9.4);
+\node[font=\small,text=jxgreen,below] at (7,-0.2) {事后检测成品 \hspace{5.2cm} 全程记录过程};
+\node[font=\small,text=jxgreen,rotate=90,above] at (-0.2,4.5) {一次性交易 \hspace{2.5cm} 持续经营服务};
+\draw[jxgray!60,dashed] (7,0) -- (7,9); \draw[jxgray!60,dashed] (0,4.5) -- (14,4.5);
+\foreach \x/\y/\t/\c in {1.8/1.4/知网 · 维普 · 万方/jxgray, 3.2/2.6/PaperPass · PaperYY/jxgray, 4.8/3.6/AI 作文批改/jxgray,
+  9.2/3.2/GPTZero/jxmid, 9.6/2.0/Grammarly Authorship/jxmid, 10.4/5.6/Turnitin Clarity/jxmid, 4.0/7.2/教培管理 SaaS/jxorange}{
+  \fill[\c] (\x,\y) circle (0.22); \node[right,font=\footnotesize,text=\c] at (\x+0.2,\y) {\t};}
+\fill[jxgreen] (12,7.6) circle (0.42); \node[left,font=\small\bfseries,text=jxgreen] at (11.5,7.6) {迹学};
+\end{tikzpicture}
+\caption{主要产品的市场定位}
+\end{figure}
+
+\subsection{竞争优势}
+\begin{enumerate}
+  \item \textbf{商业模式不同。}迹学面向写作类教培机构，以过程记录为核心、按学员订阅收费，不与检测平台在单次检测价格上竞争。
+  \item \textbf{功能完整。}任务规则设置、AI 使用管理、过程记录、规则分析、补充提问、教师复核和学情报表均在同一系统内完成，机构无需组合使用多种工具。
+  \item \textbf{适合国内使用环境。}采用中文分词和国内大模型服务；AI 使用场景管理与国内政策关于规范使用、如实标注的要求一致。
+  \item \textbf{系统可靠。}持久化分析队列、任务接管、结果整体发布和多模型切换机制，保证过程记录完整、准确，这是记录能够被各方采信的前提。
+  \item \textbf{数据积累。}过程数据随使用时间不断积累。门店更换产品将失去学员的历史成长记录，因此客户的迁移成本较高。
+\end{enumerate}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[jx,ybar,height=5.4cm,width=0.95\linewidth,ymin=0,ymax=5.6,
+  symbolic x coords={过程记录,中文写作,AI 使用管理,门店经营,多方报告,价格},xtick=data,
+  ylabel={能力评分（1–5）},bar width=7pt,legend style={at={(0.5,1.05)},anchor=south,legend columns=4},enlarge x limits=0.1]
+\addplot[fill=jxgreen,draw=none] coordinates {(过程记录,5)(中文写作,5)(AI 使用管理,5)(门店经营,4.5)(多方报告,4)(价格,4.5)};
+\addplot[fill=jxgray!70,draw=none] coordinates {(过程记录,1)(中文写作,4.5)(AI 使用管理,1)(门店经营,1)(多方报告,1.5)(价格,3)};
+\addplot[fill=jxmid!70,draw=none] coordinates {(过程记录,4.5)(中文写作,2)(AI 使用管理,4)(门店经营,1.5)(多方报告,2.5)(价格,2)};
+\addplot[fill=jxorange!80,draw=none] coordinates {(过程记录,1)(中文写作,4)(AI 使用管理,1)(门店经营,4.5)(多方报告,3)(价格,3.5)};
+\legend{迹学,国内 AIGC 检测,Turnitin Clarity,教培管理 SaaS}
+\end{axis}
+\end{tikzpicture}
+\caption{主要能力对比（团队评估）}
+\end{figure}
+\clearpage

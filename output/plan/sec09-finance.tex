@@ -1,0 +1,112 @@
+\section{财务规划}
+财务测算以月为单位，期间为 2026 年 11 月至 2029 年 10 月，共 36 个月，测算口径见附录 B。
+
+\subsection{利润预测}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries}YRRR}
+\toprule
+\multicolumn{1}{l}{单位：万元} & 第 1 年 & 第 2 年 & 第 3 年 \\ \midrule
+期末在网门店（家） & \nStoresA & \nStoresB & \nStoresC \\
+期末活跃学员（人） & \nStudentsA & \nStudentsB & \nStudentsC \\ \midrule
+门店订阅收入 & \nStoreRevA & \nStoreRevB & \nStoreRevC \\
+家长报告增值包 & \nAddonRevA & \nAddonRevB & \nAddonRevC \\
+高校课程收入 & \nUnivRevA & \nUnivRevB & \nUnivRevC \\
+\textbf{营业收入合计} & \textbf{\nRevA} & \textbf{\nRevB} & \textbf{\nRevC} \\ \midrule
+营业成本（AI、云、实施、支付） & \nCogsA & \nCogsB & \nCogsC \\
+\quad 其中：AI 调用 & \nAiCostA & \nAiCostB & \nAiCostC \\
+\quad 其中：云资源 & \nCloudA & \nCloudB & \nCloudC \\
+毛利率 & \nGMA\% & \nGMB\% & \nGMC\% \\ \midrule
+运营费用（人力、市场、佣金、办公、研发工具） & \nOpexA & \nOpexB & \nOpexC \\
+\quad 其中：人力 & \nStaffA & \nStaffB & \nStaffC \\
+\textbf{净利润} & \textbf{\nProfitA} & \textbf{\nProfitB} & \textbf{\nProfitC} \\
+期末现金 & \nCashEndA & \nCashEndB & \nCashEndC \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{figure}[H]\centering
+\begin{minipage}[b]{0.5\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[jx,ybar stacked,height=6cm,width=\linewidth,ymin=0,bar width=26pt,
+  xtick={1,2,3},xticklabels={第 1 年,第 2 年,第 3 年},ylabel={万元},
+  legend style={at={(0.02,0.98)},anchor=north west,legend columns=1},enlarge x limits=0.3]
+\addplot[fill=jxgreen,draw=none] table[x=year,y=store]{data/yearly.dat};
+\addplot[fill=jxlime,draw=none] table[x=year,y=addon]{data/yearly.dat};
+\addplot[fill=jxorange,draw=none] table[x=year,y=univ]{data/yearly.dat};
+\legend{门店订阅,家长报告,高校课程}
+\end{axis}
+\end{tikzpicture}\end{minipage}\hfill
+\begin{minipage}[b]{0.46\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[jx,xbar,height=6cm,width=0.82\linewidth,xmin=0,
+  symbolic y coords={研发工具,办公,云资源,AI 调用,市场推广,销售佣金,人力},ytick=data,bar width=8pt,
+  nodes near coords,nodes near coords style={font=\scriptsize,text=jxgreen},xlabel={第 3 年，万元},
+  xmajorgrids,ymajorgrids=false,y tick label style={font=\footnotesize},enlarge y limits=0.08]
+\addplot[fill=jxmid,draw=none] table[x=value,y=label]{data/cost_y3.dat};
+\end{axis}
+\end{tikzpicture}\end{minipage}
+\caption{三年收入结构（左）与第 3 年成本构成（右）}
+\end{figure}
+
+\subsection{客户增长与盈亏平衡}
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[jx,height=6.2cm,width=0.9\linewidth,xmin=1,xmax=36,xlabel={月份（第 1 月 = 2026 年 11 月）},
+  ylabel={万元/月},legend style={at={(0.02,0.98)},anchor=north west},legend image code/.code={\draw[#1] (0cm,0cm) -- (0.5cm,0cm);},axis y line*=left,xtick={1,6,12,18,24,30,36}]
+\addplot[jxgreen,no marks] table[x=month,y=revenue]{data/monthly.dat};
+\addplot[jxorange,no marks] table[x=month,y=cost]{data/monthly.dat};
+\addplot[jxgray,dashed,no marks,line width=0.8pt] coordinates {(\nBreakEven,0) (\nBreakEven,22)};
+\node[font=\footnotesize,text=jxgray,anchor=south east] at (axis cs:\nBreakEven,20) {第 \nBreakEven{} 月起月度盈利};
+\legend{月收入,月总成本,}
+\end{axis}
+\begin{axis}[width=0.9\linewidth,height=6.2cm,xmin=1,xmax=36,axis y line*=right,axis x line=none,ymin=0,
+  ylabel={在网门店（家）},legend image code/.code={\draw[#1] (0cm,0cm) -- (0.5cm,0cm);},ylabel style={font=\small},tick label style={font=\small},legend style={at={(0.02,0.72)},anchor=north west,draw=none,fill=none,font=\small}]
+\addplot[jxmid,line width=1.1pt,dotted,no marks] table[x=month,y=stores]{data/monthly.dat};
+\legend{在网门店（右轴）}
+\end{axis}
+\end{tikzpicture}
+\caption{月度收入、成本与在网门店}
+\end{figure}
+门店订阅费按年预收，现金流入早于收入确认。经营现金流自第 \nCashBreakEven{} 个月起持续为正，月度利润自第 \nBreakEven{} 个月起持续为正，第 3 年全年净利润 \nProfitC{} 万元。
+
+\subsection{单位经济}
+\begin{center}\renewcommand{\kpifont}{\fontsize{14}{17}\selectfont}
+\begin{minipage}[t]{0.19\linewidth}\kpi{\nARPA}{单店年收入}{元/年}\end{minipage}\hfill
+\begin{minipage}[t]{0.19\linewidth}\kpi{\nUnitGM\%}{单店毛利率}{按第 3 年口径}\end{minipage}\hfill
+\begin{minipage}[t]{0.19\linewidth}\kpi{\nCAC}{CAC}{元/家}\end{minipage}\hfill
+\begin{minipage}[t]{0.19\linewidth}\kpi{\nLTV}{LTV}{元/家}\end{minipage}\hfill
+\begin{minipage}[t]{0.19\linewidth}\kpi{\nPayback}{获客成本回收期}{个月}\end{minipage}
+\end{center}
+每名学员每月的 AI 成本为 \nAiPerStudent{} 元，年付后的实收单价为 \nPricePerStudent{} 元。若 AI 调用单价上涨至 10 倍，第 3 年毛利率为 \nAiTenGM\%。门店平均合作期按 \nLifeYears{} 年计算，客户生命周期价值与获客成本之比（LTV/CAC）为 \nLTVCAC{}。
+
+\subsection{敏感性分析}
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[jx,xbar,height=5.4cm,width=0.8\linewidth,
+  ytick={0,1,2,3,4},yticklabels={价格 ±20\%,试用转化率 ±20\%,续费率 ±10 个百分点,AI 成本 ×3 / ×0.5,线索量 ±20\%},
+  y dir=reverse,bar width=10pt,bar shift=0pt,xlabel={第 3 年净利润相对基准的变化（万元）},
+  xmajorgrids,ymajorgrids=false,enlarge y limits=0.15,legend style={at={(0.5,1.03)},anchor=south,legend columns=2}]
+\addplot[fill=jxorange,draw=none] table[x=low,y=idx]{data/tornado.dat};
+\addplot[fill=jxgreen,draw=none] table[x=high,y=idx]{data/tornado.dat};
+\legend{不利情形,有利情形}
+\end{axis}
+\end{tikzpicture}
+\caption{第 3 年净利润敏感性分析（基准值 \nProfitC{} 万元）}
+\end{figure}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries}YCCCC}
+\toprule
+变量 & 不利情形净利润（万元） & 有利情形净利润（万元） & 不利情形盈亏平衡月 & 有利情形盈亏平衡月 \\ \midrule
+价格 ±20\% & \nSensPriceLow & \nSensPriceHigh & 第 \nSensPriceBELow{} 月 & 第 \nSensPriceBEHigh{} 月 \\
+试用转化率 ±20\% & \nSensConvLow & \nSensConvHigh & 第 \nSensConvBELow{} 月 & 第 \nSensConvBEHigh{} 月 \\
+续费率 ±10 个百分点 & \nSensRenewLow & \nSensRenewHigh & 第 \nSensRenewBELow{} 月 & 第 \nSensRenewBEHigh{} 月 \\
+AI 成本 ×3 / ×0.5 & \nSensAiLow & \nSensAiHigh & 第 \nSensAiBELow{} 月 & 第 \nSensAiBEHigh{} 月 \\
+线索量 ±20\% & \nSensLeadsLow & \nSensLeadsHigh & 第 \nSensLeadsBELow{} 月 & 第 \nSensLeadsBEHigh{} 月 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+试用转化率和价格对利润的影响最大，AI 成本的影响最小。经营上应重点提高试听报告的签约转化，并保持价格稳定。各项不利情形下，盈亏平衡均在第 3 年内实现。
+\clearpage

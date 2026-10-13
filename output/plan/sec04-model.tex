@@ -1,0 +1,95 @@
+\section{商业模式}
+
+\subsection{与按次检测模式的比较}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{2.0cm}YY}
+\toprule
+维度 & 按次检测（知网、维普、万方、PaperPass 等） & 迹学过程记录订阅 \\ \midrule
+收费模式 & 按千字或按篇计费，约 2 元/千字或 20 元/篇 & 门店年费 \nBaseFee{} 元，另加每名学员每月 \nPriceSeat{} 元，按年预付 \\
+收入结构 & 单次收入，集中于毕业季 & 年度合同，按月确认收入，续费收入逐年增加 \\
+价值主张 & 识别问题：判断是否存在 AI 代写 & 呈现过程：说明作品的形成过程和学生的进步 \\
+证据形式 & 单一概率值，结论易引起争议 & 由键入、粘贴、引用、AI 调用和版本快照构成的可回放记录 \\
+使用时点 & 交稿前一次 & 覆盖写作全过程和整个学期 \\
+客户关系 & 单次交易，用户以通过阈值为目标 & 长期服务，机构依据数据开展学员服务 \\
+AI 使用管理 & 事后识别，检测与“降 AI”改写相互对抗 & 事前规范：限定场景、如实声明、自动比对 \\
+服务对象 & 学校或个人 & 机构、学生、家长 \\
+数据积累 & 仅有成品文本，无持续积累 & 过程数据持续积累，用于成长报告和学情分析 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{各参与方获得的价值}
+\begin{figure}[H]\centering
+\begin{tikzpicture}[
+  party/.style={circle,fill=jxgreen,text=white,minimum size=2.3cm,align=center,font=\bfseries},
+  val/.style={font=\footnotesize,text=jxgreen,align=center,text width=4.4cm}]
+\node[party] (o) at (0,3.2) {机构\\教师};
+\node[party,fill=jxmid] (s) at (-4.2,-1.2) {学生};
+\node[party,fill=jxorange] (p) at (4.2,-1.2) {家长\\用人方};
+\node[circle,fill=jxlime,text=jxgreen,minimum size=2cm,font=\bfseries,align=center] (c) at (0,0.6) {过程\\记录};
+\foreach \n in {o,s,p}{\draw[{Stealth}-{Stealth},jxgray,line width=0.9pt] (c) -- (\n);}
+\node[val,anchor=west] at (1.4,3.4) {教学质量可展示\\续费沟通有依据\\批改时间缩短};
+\node[val,anchor=north] at (-4.2,-2.5) {证明作品原创\\合规使用 AI 不被误判\\了解自身进步};
+\node[val,anchor=north] at (4.2,-2.5) {获得可信的成长记录\\了解课程投入效果\\作品来源可核查};
+\end{tikzpicture}
+\caption{过程记录对机构、学生和家长的价值}
+\end{figure}
+
+\subsection{商业模式画布}
+\begin{figure}[H]\centering
+\scriptsize
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={draw=white,line width=1.5pt,fill=jxlight,inner sep=4pt,anchor=north west,align=left},
+  hd/.style={font=\bfseries\small,text=jxgreen}]
+\def\W{15.6}
+% 5 列：伙伴 活动/资源 价值 关系/渠道 客户
+\node[cell,minimum width=3.12cm,minimum height=8.4cm,text width=2.85cm] at (0,0) {
+  {\bfseries\small\color{jxgreen} 关键伙伴}\\[2pt] 大模型服务商：DeepSeek、硅基流动、讯飞星火\\ 云服务商\\ 教培 SaaS 与教材渠道\\ 高校写作课程教师\\ 区域教研协会};
+\node[cell,minimum width=3.12cm,minimum height=4.2cm,text width=2.85cm] at (3.12,0) {
+  {\bfseries\small\color{jxgreen} 关键活动}\\[2pt] 过程记录与分析引擎研发\\ 门店实施与教研模板建设\\ 内容营销与渠道拓展};
+\node[cell,minimum width=3.12cm,minimum height=4.2cm,text width=2.85cm] at (3.12,-4.2) {
+  {\bfseries\small\color{jxgreen} 核心资源}\\[2pt] 已上线运行的完整系统（约 3 万行代码）\\ 6 类分析规则与多模型调用机制\\ 写作过程数据\\ 技术研发团队};
+\node[cell,fill=jxgreen,text=white,minimum width=3.12cm,minimum height=8.4cm,text width=2.85cm] at (6.24,0) {
+  {\bfseries\small\color{jxlime} 价值主张}\\[2pt]
+  \textbf{机构}：教学质量可展示，续费沟通有依据\\[2pt] \textbf{学生}：证明作品原创，规范使用 AI\\[2pt] \textbf{家长}：获得可信的成长记录};
+\node[cell,minimum width=3.12cm,minimum height=4.2cm,text width=2.85cm] at (9.36,0) {
+  {\bfseries\small\color{jxgreen} 客户关系}\\[2pt] 14 天免费试用\\ 学期复盘与客户成功服务\\ 转介绍奖励};
+\node[cell,minimum width=3.12cm,minimum height=4.2cm,text width=2.85cm] at (9.36,-4.2) {
+  {\bfseries\small\color{jxgreen} 渠道}\\[2pt] 本地上门拜访与教研沙龙\\ 小红书、抖音内容推广\\ 教培 SaaS 合作\\ 高校课程试点};
+\node[cell,minimum width=3.12cm,minimum height=8.4cm,text width=2.85cm] at (12.48,0) {
+  {\bfseries\small\color{jxgreen} 客户细分}\\[2pt] \textbf{主要市场}：作文与语文培训机构、留学文书工作室、考研考公申论辅导机构\\[3pt] \textbf{第二市场}：高校写作与通识课程};
+\node[cell,minimum width=7.8cm,minimum height=2.3cm,text width=7.4cm] at (0,-8.4) {
+  {\bfseries\small\color{jxgreen} 成本结构}\\[2pt] 以人力成本（研发、销售、客户成功）为主，其次为 AI 调用、云资源、实施费用和渠道佣金。第 3 年 AI 调用费用占收入的 \nAiShareRevC\%。};
+\node[cell,minimum width=7.8cm,minimum height=2.3cm,text width=7.4cm] at (7.8,-8.4) {
+  {\bfseries\small\color{jxgreen} 收入来源}\\[2pt] 门店订阅：基础年费 \nBaseFee{} 元 + \nPriceSeat{} 元/学员/月\\ 家长成长报告增值包 \nAddonPrice{} 元/年\\ 高校课程版 \nUnivPrice{} 元/学生/学期};
+\end{tikzpicture}
+\caption{迹学商业模式画布}
+\end{figure}
+
+\subsection{定价设计}
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries}p{2.6cm}p{3.6cm}Y}
+\toprule
+产品 & 价格 & 内容 \\ \midrule
+门店版 & 基础 \nBaseFee{} 元/年\newline + \nPriceSeat{} 元/学员/月 & 单校区，教师账号数量不限；含写作过程记录、风险分析、AI 辅助批改和学情报表；年付优惠 \nDiscount\% \\
+家长成长报告包 & \nAddonPrice{} 元/门店/年 & 学期成长报告、家长端查看、报告分享链接（计划 2027 年 8 月上线） \\
+高校课程版 & \nUnivPrice{} 元/学生/学期 & 按课程开通，含课程资料检索、AI 使用场景管理和相似度比对 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+学员订阅费标价为每人每月 \nPriceSeat{} 元，年付后为 \nPricePerStudent{} 元，约为一次作文课课时费的 5\%。门店可将其计入课程套餐，作为“写作过程档案”服务向家长提供。与按次检测相比，这一定价对应的是覆盖整个学期的过程记录服务。
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[jx,ybar,height=5.6cm,width=0.85\linewidth,ymin=0,
+  symbolic x coords={年费合同,续费率提升增收,试听转化提升增收},xtick={年费合同,续费率提升增收,试听转化提升增收},bar width=26pt,bar shift=0pt,
+  nodes near coords,nodes near coords style={font=\small,text=jxgreen},ylabel={元/年},
+  enlarge x limits=0.25,scaled y ticks=false,yticklabel style={/pgf/number format/fixed}]
+\addplot[fill=jxmid,draw=none] table[x=label,y=value]{data/store_case.dat};
+\end{axis}
+\end{tikzpicture}
+\caption{典型门店（在读学员 \nStStudents{} 名）年度订阅费用与预计增收（元）}
+\end{figure}
+以在读学员 \nStStudents{} 名、学员年课费 \simv{\nStFee{} 元}、续费率 \nStRenew\%、月均试听 \simv{\nStTrials{} 人}的门店为例，续费率和试听转化率各提高 \nStRenewUp{} 个百分点时，门店年增收约 \nStGain{} 元，为年订阅费用 \nStContract{} 元的 \nStROI{} 倍。
+\clearpage

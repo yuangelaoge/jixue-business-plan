@@ -1,0 +1,55 @@
+\section{目标客户与营销策略}
+
+\subsection{客户画像}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{2.4cm}YYY}
+\toprule
+ & 作文与语文培训 & 留学文书工作室 & 考研考公申论辅导 \\ \midrule
+规模 & 2–6 名教师，在读学员 60–150 人 & 2–5 名顾问，单季 20–60 名学生 & 申论单科班或小班，学员 30–200 人 \\
+客单价 & 作文小班约 150–200 元/次 & 文书套餐上万元 & 考公网课 2,000–8,000 元，线下班 1–3 万元 \\
+主要需求 & 向家长展示进步，提高续费率 & 证明文书由学生本人完成 & 跟踪练习过程，提高批改效率 \\
+决策人 & 校长或创始人 & 工作室负责人 & 教研主管 \\
+适用功能 & 试听过程报告、学期成长报告 & 写作过程档案、原创证明 & 风险提示、AI 辅助批改、学情报表 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{获客转化}
+第 3 年预计获得门店线索约 \nLeadsC{} 条（其中转介绍 \nRefsC{} 条）。按线索转试用率 \nConvLT\%、试用转付费率 \nConvTPC\% 计算，全年新签门店 \nNewStoresC{} 家。
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[jx,xbar,height=4.6cm,width=0.8\linewidth,xmin=0,
+  ytick={0,1,2},yticklabels={线索,14 天试用,新签门店},y dir=reverse,bar width=16pt,
+  nodes near coords,nodes near coords style={font=\small,text=jxgreen},xlabel={第 3 年（家）},enlarge y limits=0.3,xmajorgrids,ymajorgrids=false]
+\addplot[fill=jxmid,draw=none] table[x=value,y=idx]{data/funnel.dat};
+\end{axis}
+\end{tikzpicture}
+\caption{第 3 年门店获客转化}
+\end{figure}
+
+\subsection{营销策略}
+\begin{enumerate}
+  \item \textbf{以试听报告促成签约。}提供 \nTrialDays{} 天免费试用。门店在试听课上使用迹学，课后即可向家长提供该次写作的过程报告。这一功能见效最快，是促成签约的主要依据。
+  \item \textbf{区域集中拓展。}首先覆盖重庆主城区，再逐步进入成都、贵阳、昆明。每名销售人员每月拜访约 25 家门店，并定期举办以 AI 时代作文教学为主题的教研沙龙。
+  \item \textbf{内容营销。}在小红书、抖音发布作文写作过程回放短视频，面向家长和机构经营者两类受众。
+  \item \textbf{转介绍激励。}教培机构经营者之间联系紧密。每成功推荐一家门店，推荐方和新签门店各获赠一个月服务。家长分享学期成长报告也可带来新的生源和门店客户。
+  \item \textbf{渠道合作。}第 2 年起与教培管理 SaaS 和教材渠道合作，渠道分成为首年合同额的 20\%。
+  \item \textbf{高校案例。}将高校写作课程的使用案例纳入门店销售材料，作为技术成熟度和合规性的佐证。
+\end{enumerate}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=0.4cm,
+  s/.style={rounded corners=3pt,fill=jxlight,text=jxgreen,minimum width=2.7cm,minimum height=1.2cm,font=\footnotesize,align=center}]
+\node[s] (a) {获取线索\\\tiny 拜访·沙龙·内容·渠道};
+\node[s,right=of a] (b) {14 天试用\\\tiny 用于试听课};
+\node[s,right=of b] (c) {试听过程报告\\\tiny 课后交付家长};
+\node[s,right=of c,fill=jxgreen,text=white] (d) {签约年付\\\tiny 上门实施培训};
+\node[s,right=of d,fill=jxlime] (e) {学期复盘\\\tiny 续费与转介绍};
+\foreach \x/\y in {a/b,b/c,c/d,d/e}{\draw[-{Stealth},jxmid,line width=1pt](\x)--(\y);}
+\draw[-{Stealth},jxorange,dashed,line width=1pt] (e.north) -- ++(0,0.5) -| (a.north);
+\end{tikzpicture}
+\caption{门店销售与服务流程}
+\end{figure}
+\clearpage

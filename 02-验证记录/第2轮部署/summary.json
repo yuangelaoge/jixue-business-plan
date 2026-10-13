@@ -1,0 +1,35 @@
+{
+  "round": 2,
+  "commit": "924866ec60e7bdbd404b636b3bb2a2206d7c030c",
+  "finishedAt": "2026-10-11T01:38:01",
+  "status": "validated",
+  "deploymentSucceeded": true,
+  "scope": "Frontend responsive layout and READY_TO_SUBMIT card label",
+  "staticFilesPassed": 72,
+  "authenticatedApiChecksPassed": 4,
+  "persistenceCheckPassed": true,
+  "responsiveWidths": [
+    390,
+    628,
+    1280
+  ],
+  "editorWidths": [
+    342,
+    564,
+    521.609375
+  ],
+  "headerOverlap": false,
+  "browserConsoleWarningsAndErrors": 0,
+  "viewportReset": true,
+  "privateConfigPreserved": true,
+  "modelCallCountUnchanged": true,
+  "newBusinessAccountsOrCoursesCreated": false,
+  "codeDefectsFound": [],
+  "reportPath": "/Users/david/Desktop/迹学/xueji/output/deployment-hangzhou/round-2/report.md",
+  "screenshots": [
+    "/Users/david/Desktop/迹学/xueji/output/deployment-hangzhou/round-2/writing-390.jpg",
+    "/Users/david/Desktop/迹学/xueji/output/deployment-hangzhou/round-2/writing-628.jpg",
+    "/Users/david/Desktop/迹学/xueji/output/deployment-hangzhou/round-2/writing-1280.jpg"
+  ],
+  "inheritedExternalLimitation": "Student AI upstream failure from round 1 remains; no model calls retried this round."
+}

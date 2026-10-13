@@ -1,0 +1,60 @@
+\section{项目背景}
+
+\subsection{典型场景}
+重庆一家作文工作室的教师收到一名六年级学生的周记，文章结构完整、语句通顺，而该生前一周的习作还难以写出完整段落。教师无法判断这篇周记有多少出自学生本人，给分时缺少依据。家长在班级群里询问孩子是否有进步，教师能提供的只有几张批改照片。高校中也存在类似情况：有研究生的原创论文被检测平台判为 AI 生成，经过多次复测和改写，累计花费 780 元，检测结论仍未被各方认可。
+
+上述情况有共同的成因。生成式 AI 普及后，仅凭成品已无法判断写作者的真实投入和能力。教师需要判断作品是否由学生独立完成，家长需要了解课程投入是否带来进步，学生也需要有办法证明作品为本人所写。
+
+\subsection{评价重心由结果转向过程}
+其他行业也经历过评价重心从结果转向过程的变化：财务领域在核对账目之外建立了流程审计，食品行业在抽检成品之外建立了全程追溯。写作评价正出现同样的变化。一篇作文的写作时间分布、引用资料的来源、使用 AI 的环节和修改次数，比成品本身更能说明写作者的实际能力与投入。
+
+迹学据此提出，过程数据可以成为 AI 时代写作教育的信用基础。真实、连续、可解释的过程记录对三方都有价值：
+\begin{itemize}
+  \item 机构可以向家长展示教学质量，续费和转介绍有据可依；
+  \item 学生可以证明作品为本人原创，在规则允许范围内使用 AI 不会招致怀疑；
+  \item 家长及其他使用方可以获得可信的成长记录，而不只是一个分数。
+\end{itemize}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[jxlight,rounded corners=4pt] (0,0) rectangle (6.6,3.6);
+\fill[jxgreen,rounded corners=4pt] (7.6,0) rectangle (14.6,3.6);
+\node[font=\bfseries,text=jxgreen] at (3.3,3.15) {按次检测};
+\node[font=\bfseries,text=jxlime] at (11.1,3.15) {过程记录};
+\node[align=left,font=\small,text=jxgreen,text width=6cm] at (3.3,1.45) {
+  · 交稿后一次性筛查\\ · 输出概率值，结论易引起争议\\ · 按千字或按篇付费\\ · 检测完成后服务即结束};
+\node[align=left,font=\small,text=white,text width=6.4cm] at (11.1,1.45) {
+  · 写作过程中自动记录\\ · 记录可回放、可解释\\ · 按学员订阅\\ · 数据覆盖整个学期};
+\draw[-{Stealth[length=4mm]},line width=2pt,jxorange] (6.7,1.8) -- (7.5,1.8);
+\end{tikzpicture}
+\caption{按次检测与过程记录的比较}
+\end{figure}
+
+\subsection{选择教培机构作为首发市场的原因}
+高校是 AIGC 检测的主要用户，但采购周期长，决策涉及多个部门。写作类教培机构的收入直接取决于续费率和试听转化率，经营者本人即决策人，对能够提升这两项指标的工具付费意愿较强。迹学将在高校课程中形成的过程记录能力用于门店经营的四个环节：
+\begin{itemize}
+  \item 试听课结束时，向家长提供该次写作的过程报告，包括写作时长、修改次数和教师批注；
+  \item 日常教学中，教师借助风险提示和 AI 辅助解读，定位需要重点辅导的段落；
+  \item 家长沟通中，定期提供学期成长报告；
+  \item 续费季，以整个学期的写作数据支持续费沟通，学生和家长分享报告时带来转介绍。
+\end{itemize}
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=0.35cm and 0.35cm,
+  st/.style={draw=none,fill=jxgreen,text=white,rounded corners=3pt,minimum width=3.2cm,minimum height=1.2cm,align=center,font=\small},
+  lb/.style={font=\footnotesize,text=jxgray,align=center}]
+\node[st] (a) {试听转化\\\footnotesize 写作过程展示};
+\node[st,right=of a] (b) {教学交付\\\footnotesize 过程记录与 AI 辅助批改};
+\node[st,right=of b] (c) {家长服务\\\footnotesize 学期成长报告};
+\node[st,right=of c,fill=jxlime,text=jxgreen] (d) {续费与转介绍\\\footnotesize 学期写作数据};
+\foreach \x/\y in {a/b,b/c,c/d}{\draw[-{Stealth[length=2.5mm]},jxmid,line width=1pt] (\x) -- (\y);}
+\draw[-{Stealth[length=2.5mm]},jxorange,line width=1pt,dashed] (d.south) -- ++(0,-0.6) -| node[pos=0.25,below,lb]{转介绍带来新的试听} (a.south);
+\end{tikzpicture}
+\caption{门店经营环节与迹学功能的对应关系}
+\end{figure}
+高校写作课程作为第二市场，用于证明产品的技术成熟度和需求的真实性。迹学最初面向高校课程开发，目前已与西南大学计算机与信息科学学院、马克思主义学院的多门课程建立联系。
+
+\begin{figure}[H]\centering
+\shot[0.42]{figs/01-首页.jpg}{}
+\caption{迹学登录首页}
+\end{figure}
+\clearpage

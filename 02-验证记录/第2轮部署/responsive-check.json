@@ -1,0 +1,255 @@
+{
+  "url": "http://42.121.118.102/s/writing/1",
+  "checks": [
+    {
+      "width": 390,
+      "document": {
+        "activePanel": "document",
+        "documentPanel": {
+          "height": 588.2890625,
+          "visible": true,
+          "width": 390,
+          "x": 0,
+          "y": 255.7109375
+        },
+        "documentWidth": 390,
+        "editor": {
+          "height": 212.7890625,
+          "visible": true,
+          "width": 342,
+          "x": 24,
+          "y": 390.3515625
+        },
+        "headerTaskAndActionsOverlap": false,
+        "outline": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "tools": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "viewportWidth": 390
+      },
+      "outline": {
+        "activePanel": "outline",
+        "documentPanel": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "documentWidth": 390,
+        "editor": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "headerTaskAndActionsOverlap": false,
+        "outline": {
+          "height": 588.2890625,
+          "visible": true,
+          "width": 390,
+          "x": 0,
+          "y": 255.7109375
+        },
+        "tools": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "viewportWidth": 390
+      },
+      "tools": {
+        "activePanel": "tools",
+        "documentPanel": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "documentWidth": 390,
+        "editor": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "headerTaskAndActionsOverlap": false,
+        "outline": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "tools": {
+          "height": 588.2890625,
+          "visible": true,
+          "width": 390,
+          "x": 0,
+          "y": 255.7109375
+        },
+        "viewportWidth": 390
+      }
+    },
+    {
+      "width": 628,
+      "document": {
+        "activePanel": "document",
+        "documentPanel": {
+          "height": 667.359375,
+          "visible": true,
+          "width": 628,
+          "x": 0,
+          "y": 232.640625
+        },
+        "documentWidth": 628,
+        "editor": {
+          "height": 121.59375,
+          "visible": true,
+          "width": 564,
+          "x": 32,
+          "y": 373.28125
+        },
+        "headerTaskAndActionsOverlap": false,
+        "outline": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "tools": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "viewportWidth": 628
+      },
+      "outline": {
+        "activePanel": "outline",
+        "documentPanel": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "documentWidth": 628,
+        "editor": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "headerTaskAndActionsOverlap": false,
+        "outline": {
+          "height": 667.359375,
+          "visible": true,
+          "width": 628,
+          "x": 0,
+          "y": 232.640625
+        },
+        "tools": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "viewportWidth": 628
+      },
+      "tools": {
+        "activePanel": "tools",
+        "documentPanel": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "documentWidth": 628,
+        "editor": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "headerTaskAndActionsOverlap": false,
+        "outline": {
+          "height": 0,
+          "visible": false,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "tools": {
+          "height": 667.359375,
+          "visible": true,
+          "width": 628,
+          "x": 0,
+          "y": 232.640625
+        },
+        "viewportWidth": 628
+      },
+      "searchTabVisible": true
+    },
+    {
+      "width": 1280,
+      "document": {
+        "activePanel": "document",
+        "documentPanel": {
+          "height": 754.359375,
+          "visible": true,
+          "width": 624,
+          "x": 296,
+          "y": 145.640625
+        },
+        "documentWidth": 1280,
+        "editor": {
+          "height": 151.9921875,
+          "visible": true,
+          "width": 521.609375,
+          "x": 347.1953125,
+          "y": 357.28125
+        },
+        "headerTaskAndActionsOverlap": false,
+        "outline": {
+          "height": 754.359375,
+          "visible": true,
+          "width": 220,
+          "x": 76,
+          "y": 145.640625
+        },
+        "tools": {
+          "height": 754.359375,
+          "visible": true,
+          "width": 360,
+          "x": 920,
+          "y": 145.640625
+        },
+        "viewportWidth": 1280
+      },
+      "searchTabVisible": true
+    }
+  ],
+  "consoleWarningsAndErrors": []
+}

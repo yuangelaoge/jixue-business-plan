@@ -1,0 +1,101 @@
+\section{产品与技术}
+
+\subsection{产品构成}
+迹学由学生端、教师端、管理端和分析引擎四部分组成，支持从布置任务、写作记录、提交分析、教师复核到学情统计的完整教学流程。
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=0.5cm,
+  blk/.style={rounded corners=3pt,fill=jxlight,draw=none,minimum width=3.4cm,minimum height=0.75cm,font=\footnotesize,text=jxgreen,align=center},
+  hd/.style={rounded corners=3pt,fill=jxgreen,text=white,minimum width=3.4cm,minimum height=0.8cm,font=\small\bfseries}]
+\matrix[column sep=0.35cm,row sep=0.18cm]{
+\node[hd]{学生端}; & \node[hd,fill=jxmid]{分析引擎}; & \node[hd]{教师端}; & \node[hd,fill=jxorange]{管理端}; \\
+\node[blk]{在线写作与自动保存}; & \node[blk]{持久化分析队列}; & \node[blk]{任务规则与 AI 场景}; & \node[blk]{用户与角色}; \\
+\node[blk]{版本快照与历史}; & \node[blk]{6 类过程规则}; & \node[blk]{过程复核}; & \node[blk]{课程与成员分配}; \\
+\node[blk]{受控 AI 助手（5 种模式）}; & \node[blk]{风险定位到句子}; & \node[blk]{同任务相似度比对}; & \node[blk]{管理概览}; \\
+\node[blk]{课程资料检索与来源标注}; & \node[blk]{文风模型判断}; & \node[blk]{AI 辅助风险解读}; & \\
+\node[blk]{AI 使用声明与写作反思}; & \node[blk]{补充提问生成}; & \node[blk]{评分、评语、退回修改}; & \\
+\node[blk]{补充说明作答}; & \node[blk]{多模型切换与重试}; & \node[blk]{学情报表与热力矩阵}; & \\
+};
+\end{tikzpicture}
+\caption{迹学功能架构}
+\end{figure}
+
+\subsection{学生端}
+学生在迹学写作空间中完成作文。系统每 2 秒自动保存一次，支持手动创建快照和查看历史版本。写作期间，系统分批记录键入、粘贴、复制、删除、窗口切换等操作，以及从 AI 面板或资料检索结果插入内容的操作。粘贴内容按任务设定的字数阈值区分为短句粘贴和引用；学生标注的引用来源同步生成来源链接，系统据此计算来源覆盖率。
+
+AI 助手提供提纲、结构、润色、改写、概括 5 种模式。教师可为每项任务指定开放的模式，并设置每日 token 额度，每次调用均留存记录。提交前，学生须填写 AI 使用声明和写作反思，系统将声明内容与实际调用记录进行比对。
+
+\begin{figure}[H]\centering
+\begin{minipage}[b]{0.47\linewidth}\centering\shot[0.95]{figs/03-学生端写作空间.jpg}{}\par\small (a) 写作空间：正文、大纲、AI 与检索\end{minipage}\hfill
+\begin{minipage}[b]{0.47\linewidth}\centering\shot[0.95]{figs/dashboard-top.jpg}{}\par\small (b) 学生工作台：任务与写作进度\end{minipage}
+\caption{学生端界面}
+\end{figure}
+
+\subsection{分析引擎}
+作业提交后进入持久化分析队列，依次完成数据组装、规则评估、句子定位、追问生成和结果发布。规则引擎包含 6 类过程规则：
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\ttfamily\leavevmode\color{jxgreen}}p{4.3cm}Y}
+\toprule
+\normalfont\bfseries 规则 & \bfseries 识别内容 \\ \midrule
+BURST\_INSERT & 扣除 AI 插入、粘贴和引用后，正文增长速度超过阈值 \\
+DEADLINE\_RUSH & 写作集中在截止时间前完成 \\
+VERSION\_JUMP & 相邻版本间内容变化过大（与增速规则重叠时合并） \\
+UNSOURCED\_LARGE & 大段内容未标注来源 \\
+DECLARATION\_MISMATCH & AI 使用声明与实际调用记录不一致 \\
+STYLE\_JUMP & 前后文风差异明显，由大模型进行判断 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+风险提示定位到具体句子，系统据此生成补充提问；学生作答后，由模型评估其说明是否合理。作业是否通过始终由教师决定，系统不自动给出结论。过程记录用于为教师判断提供依据。
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=0.32cm,
+  stg/.style={rounded corners=3pt,fill=jxgreen,text=white,minimum height=1.05cm,minimum width=2.1cm,font=\footnotesize,align=center}]
+\node[stg,fill=jxgray] (q) {排队\\\tiny QUEUED};
+\node[stg,right=of q] (a) {数据组装\\\tiny ASSEMBLING};
+\node[stg,right=of a] (r) {规则评估\\\tiny RULES};
+\node[stg,right=of r] (l) {句子定位\\\tiny LOCALIZING};
+\node[stg,right=of l] (v) {生成追问\\\tiny VALIDATION};
+\node[stg,right=of v,fill=jxlime,text=jxgreen] (p) {结果发布\\\tiny PUBLISHING};
+\foreach \x/\y in {q/a,a/r,r/l,l/v,v/p}{\draw[-{Stealth},jxmid,line width=1pt] (\x)--(\y);}
+\node[below=0.45cm of r,font=\footnotesize,text=jxgray,align=center,text width=13cm] (n) {队列每 30 秒扫描一次 · 执行任务定时上报心跳，10 分钟无响应由其他节点接管 · 失败后自动重试，最多 3 次 · 调用模型期间不占用数据库锁 · 发布前核对版本与轮次，避免旧结果覆盖新提交};
+\end{tikzpicture}
+\caption{分析流程与可靠性机制}
+\end{figure}
+
+\subsection{教师端}
+过程复核页集中展示正文、风险提示、写作时间线、操作事件、来源、版本、补充说明和相似度结果。教师可逐条确认或排除风险提示，调用 AI 解读风险，给出 0–100 分的成绩和评语，也可退回学生修改，退回时须填写评语。同任务相似度比对采用 8 字符指纹算法，过滤常见公共片段后进行聚类，教师的每次判定均单独留存。学情报表包括汇总、趋势、任务完成热力图、成绩分布、审阅进度、学术诚信和课程对比 7 个部分。
+
+\begin{figure}[H]\centering
+\begin{minipage}[b]{0.47\linewidth}\centering\shot[0.95]{figs/04-教师端过程复核.jpg}{}\par\small (a) 过程复核：风险评分与写作时间线\end{minipage}\hfill
+\begin{minipage}[b]{0.47\linewidth}\centering\shot[0.95]{figs/analytics-top.jpg}{}\par\small (b) 学情报表：班级学情概览\end{minipage}
+\caption{教师端界面}
+\end{figure}
+
+\subsection{技术架构}
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{2.4cm}Y}
+\toprule
+层次 & 技术方案 \\ \midrule
+前端 & React 18、TypeScript、Vite、Ant Design 5、Tiptap 编辑器、ECharts；390/628/1280 像素多端自适应 \\
+后端 & Spring Boot 3、Java 17、PostgreSQL、Redis、Flyway（V1–V7 共 25 张业务表）、jieba 中文分词 \\
+AI 调用 & 学生写作以 DeepSeek 为主通道、硅基流动为备用通道；文风判断按多个供应商依次切换；教师解读使用讯飞星火 MaaS；每次调用记录供应商、模型及是否切换 \\
+安全 & JWT 认证，支持令牌统一失效；按角色和课程归属进行权限校验；采用事务锁与乐观锁控制并发；事件与提交接口支持重复请求；密钥仅保存在服务器私有配置中 \\
+部署 & 本地构建后上传，Nginx + systemd 单机部署；发布包经 SHA-256 校验；升级时保留数据库和快照 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{多终端适配}
+写作页适配手机、平板和桌面三种屏幕宽度。窄屏下正文默认占满宽度，通过“正文 / 大纲 / AI 与检索”标签切换面板；宽屏下保持三栏布局。公网测试中，390、628、1280 像素宽度下的正文区域宽度分别为 342、564、522 像素，页面无横向溢出，浏览器控制台无警告和错误。
+
+\begin{figure}[H]\centering
+\begin{minipage}[b]{0.25\linewidth}\centering\shot[0.98]{figs/writing-390.jpg}{}\par\small (a) 390 像素\end{minipage}\hfill
+\begin{minipage}[b]{0.71\linewidth}\centering\shot[0.98]{figs/writing-1280.jpg}{}\par\small (b) 1280 像素\end{minipage}
+\caption{写作页在不同屏幕宽度下的显示效果}
+\end{figure}
+\clearpage

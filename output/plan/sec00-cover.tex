@@ -1,0 +1,32 @@
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  % 左侧色条与底部色带
+  \fill[jxgreen] (current page.north west) rectangle ([xshift=1.1cm]current page.south west);
+  \fill[jxgreen] ([yshift=1.6cm]current page.south west) rectangle (current page.south east);
+  % 标识
+  \node[anchor=north west,fill=jxgreen,text=white,rounded corners=3pt,minimum size=1.15cm,inner sep=0pt,
+        font=\fontsize{20}{20}\selectfont\bfseries] (logo) at ([xshift=3cm,yshift=-3cm]current page.north west) {迹};
+  % 标题区
+  \node[anchor=north west,text=jxgray,font=\large] at ([xshift=3cm,yshift=-8.6cm]current page.north west) {商业计划书};
+  \node[anchor=north west,text=jxgreen,font=\fontsize{40}{46}\selectfont\CJKfamily{hei}] at ([xshift=2.95cm,yshift=-9.7cm]current page.north west) {迹学};
+  \node[anchor=north west,text=black!85,font=\fontsize{19}{24}\selectfont] at ([xshift=3cm,yshift=-12.2cm]current page.north west)
+    {写作过程记录与教培机构经营服务平台};
+  \draw[jxgreen,line width=1.2pt] ([xshift=3cm,yshift=-13.9cm]current page.north west) -- ++(2.2cm,0);
+  % 信息栏
+  \node[anchor=north west,align=left,font=\normalsize,text=black!80] at ([xshift=3cm,yshift=-18.6cm]current page.north west) {%
+    \renewcommand{\arraystretch}{1.9}%
+    \begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
+      {\color{jxgray}参赛赛道} & 经管商业模式创新 \\
+      {\color{jxgray}项目团队} & 迹学项目组 \\
+      {\color{jxgray}编制日期} & 2026 年 10 月 \\
+    \end{tabular}};
+  \node[anchor=south west,text=white!85,font=\footnotesize] at ([xshift=3cm,yshift=0.55cm]current page.south west)
+    {本计划书仅供评审使用，未经许可请勿复制或外传};
+\end{tikzpicture}
+\end{titlepage}
+\setcounter{page}{1}
+\pagenumbering{Roman}
+{\hypersetup{linkcolor=jxgreen}\tableofcontents}
+\clearpage
+\pagenumbering{arabic}

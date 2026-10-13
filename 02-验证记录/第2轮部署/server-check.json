@@ -1,0 +1,37 @@
+{
+  "migrations": [
+    {
+      "version": "1",
+      "success": true
+    },
+    {
+      "version": "2",
+      "success": true
+    },
+    {
+      "version": "3",
+      "success": true
+    },
+    {
+      "version": "4",
+      "success": true
+    },
+    {
+      "version": "5",
+      "success": true
+    },
+    {
+      "version": "6",
+      "success": true
+    },
+    {
+      "version": "7",
+      "success": true
+    }
+  ],
+  "modelCallCount": 7,
+  "modelLatestCallId": 7,
+  "servicesAndResources": "active\nactive\nactive\nactive\nenabled\nenabled\nenabled\nenabled\n              total        used        free      shared  buff/cache   available\nMem:           1870         831         260          20         961        1039\nSwap:          4095          12        4083\nFilesystem      Size  Used Avail Use% Mounted on\n/dev/vda3        40G  9.4G   28G  26% /\nnginx: the configuration file /etc/nginx/nginx.conf syntax is ok\nnginx: configuration file /etc/nginx/nginx.conf test is successful\n",
+  "privateEnvPreserved": true,
+  "deployedBackendMatchesArchive": true
+}

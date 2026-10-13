@@ -1,0 +1,64 @@
+\section{行业现状与市场分析}
+
+\subsection{按次检测模式存在的问题}
+\begin{enumerate}
+  \item \textbf{检测结论可靠性不足。}AI 检测输出的是概率估计，难以作为认定依据。同一文本在不同平台的结果可能相差 50\% 以上，朱自清的散文曾被判出 62.88\% 的 AI 疑似率。已有研究指出，对 AI 文本做简单改写后，检测器的准确率会接近随机水平\textsuperscript{[25]}。
+  \item \textbf{收费方式引发规避行为。}知网、万方的 AIGC 检测约 2 元/千字，维普约 20 元/篇，一篇论文通常需检测 3–5 次。按次收费使用户关注点集中于能否通过阈值，市场上随之出现“降 AI”改写服务，部分服务价格已低于检测本身。
+  \item \textbf{服务关系不具持续性。}检测集中在交稿前进行，平台不掌握写作过程信息，难以为机构、教师和家长提供持续服务。
+\end{enumerate}
+
+\subsection{写作类教培机构的经营问题}
+写作类教培机构包括中小学作文与语文素养培训、留学文书辅导和考研考公申论辅导。此类机构的收入主要取决于试听转化率和续费率，行业公开资料显示，两项指标近年均呈下降趋势。
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[jx,xbar,height=5.4cm,width=0.82\linewidth,xmin=0,xmax=75,
+  symbolic y coords={自然到访转化率（2025）,自然到访转化率（往年）,试听当天转化率,行业平均续费率,老学员年续报率},
+  ytick=data,y tick label style={font=\small},bar width=11pt,
+  nodes near coords={\pgfmathprintnumber\pgfplotspointmeta\%},nodes near coords style={font=\small,text=jxgreen},
+  xlabel={\%},xmajorgrids,ymajorgrids=false,enlarge y limits=0.15]
+\addplot[fill=jxmid,draw=none] coordinates {(7.9,自然到访转化率（2025）) (12.3,自然到访转化率（往年）) (40.84,试听当天转化率) (62,行业平均续费率) (57.2,老学员年续报率)};
+\end{axis}
+\end{tikzpicture}
+\caption{教培机构经营指标（数据来源：附录 A [6][7]）}
+\end{figure}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{2.2cm}YY}
+\toprule
+环节 & 现状 & 影响 \\ \midrule
+试听转化 & 试听课只能展示作文成品，家长难以判断教学效果 & 自然到访转化率由 12.3\% 降至 7.9\%，获客成本同比上升 18.7\% \\
+教学交付 & 教师逐篇批改，难以判断作文是否由学生独立完成 & 批改工作量大，教学反馈缺少依据 \\
+家长服务 & 家长只能看到分数和批改照片 & 家长对课程效果的认可度低，续费意愿下降 \\
+续费与转介绍 & 续费沟通缺少学期成长记录 & 老学员年续报率均值 57.2\%，超过 30\% 的机构因续费率不足导致营收下滑 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{政策环境}
+\begin{itemize}
+  \item 《生成式人工智能服务管理暂行办法》（国家网信办等七部门，2023 年 8 月施行）要求防止未成年人过度依赖生成式 AI 服务。
+  \item 《中小学生成式人工智能使用指南（2025 年版）》（教育部基础教育教学指导委员会，2025 年 5 月）提出学生不应在作业中简单复制 AI 生成内容，严禁利用 AI 作弊。
+  \item 《中华人民共和国学位法》（2025 年 1 月施行）第三十七条规定，学位论文存在代写、剽窃、伪造等学术不端行为的，可以不授予或撤销学位。
+  \item 复旦大学 2024 年 11 月出台本科毕业论文 AI 工具使用规定；天津科技大学设定本科论文 AI 生成内容上限 40\%；北京师范大学、华东师范大学要求标注 AI 生成内容。
+\end{itemize}
+上述文件的共同要求是：允许在规定范围内使用 AI，使用情况须如实标注，禁止代写。迹学的功能设计与此一致：教师为每项任务设定允许的 AI 使用场景，学生在系统内使用 AI 并填写使用声明，系统自动比对声明内容与实际调用记录。
+
+\subsection{市场规模}
+以全国民办教育培训机构约 \nInst{} 万家为基数，按 15\% 的比例估算开设写作类业务的机构，约 \nTamN{} 家。按单店年收入 \nARPA{} 元计算，全国写作类机构的订阅市场规模约 \nTamV{} 亿元。首发市场为西南五省区市，约 \nSamN{} 家机构，对应市场规模 \nSamV{} 万元。第 3 年末计划在网门店 \nStoresC{} 家，占首发市场的 \nSomShare\%。高校写作课程等其他市场未计入上述规模，财务测算中仅计入少量高校课程收入。
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\fill[jxlight] (0,0) circle (3.0);
+\fill[jxmid!55] (0,-0.9) circle (2.05);
+\fill[jxgreen] (0,-1.85) circle (1.1);
+\node[text=jxgreen,font=\small\bfseries,align=center] at (0,2.25) {全国写作类机构\\\nTamN{} 家 · \nTamV{} 亿元};
+\node[text=white,font=\small\bfseries,align=center] at (0,0.45) {西南五省区市\\\nSamN{} 家 · \nSamV{} 万元};
+\node[text=jxlime,font=\small\bfseries,align=center] at (0,-1.85) {第 3 年目标\\\nStoresC{} 家};
+\node[anchor=west,font=\small,text=jxgray,align=left,text width=6.2cm] at (3.6,0) {
+  \textbf{测算口径}\\单店年收入 \nARPA{} 元，由基础年费、学员订阅费（年付优惠 \nDiscount\%）和家长报告增值包（渗透率 \nAddonAttach\%）构成。\\[3pt]
+  高校课程市场未计入左图。};
+\end{tikzpicture}
+\caption{市场规模与第 3 年目标}
+\end{figure}
+\clearpage

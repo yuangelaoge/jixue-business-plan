@@ -1,0 +1,37 @@
+\section{发展规划}
+
+\subsection{产品规划}
+现有系统已实现写作记录、分析、复核和学情统计功能。为覆盖门店经营的各个环节，计划陆续上线以下功能：
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{2.6cm}p{2.4cm}Y}
+\toprule
+功能 & 上线时间 & 内容 \\ \midrule
+试听过程报告 & 2027 年 1 月 & 生成单篇作文的过程报告，包括写作时长、修改次数、AI 使用情况和教师批注，家长扫码查看 \\
+机构多租户 & 2027 年 3 月 & 同一系统服务多家门店，支持校区、套餐和账单管理，学员可自助注册 \\
+家长端与成长报告 & 2027 年 8 月 & 学期成长报告、作文档案和分享链接，提供微信小程序入口 \\
+报告导出 & 2027 年 8 月 & 过程报告和成长报告导出为 PDF，可用于留学申请材料 \\
+教研模板库 & 2028 年 3 月 & 按年级和文体整理写作任务模板与评分量表 \\
+开放接口 & 2028 年 9 月 & 对接教培管理 SaaS 和高校教学平台 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{市场规划}
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\c/\t/\a/\b in {0/jxgreen/第 1 年 · 验证/重庆主城区/{在网门店 \nStoresA{} 家\\验证试听报告的签约效果\\高校课程每学期 \nUnivCA{} 门},
+  1/jxmid/第 2 年 · 扩张/成渝双城/{在网门店 \nStoresB{} 家\\家长端与多租户上线\\渠道合作启动},
+  2/jxorange/第 3 年 · 推广/西南五省区市/{在网门店 \nStoresC{} 家\\实现月度持续盈利\\高校课程每学期 \nUnivCC{} 门}}{
+  \fill[\c,rounded corners=4pt] (\i*5.1,0) rectangle (\i*5.1+4.8,4.2);
+  \node[text=white,font=\bfseries] at (\i*5.1+2.4,3.65) {\t};
+  \node[text=jxlime,font=\small] at (\i*5.1+2.4,3.0) {\a};
+  \node[text=white,font=\footnotesize,align=center] at (\i*5.1+2.4,1.5) {\b};
+}
+\end{tikzpicture}
+\caption{三年市场规划}
+\end{figure}
+
+\subsection{长期规划}
+实验报告、编程作业和设计作品同样需要证明完成过程的真实性。迹学计划在写作场景成熟后，将过程记录扩展至上述学习场景。
+\clearpage

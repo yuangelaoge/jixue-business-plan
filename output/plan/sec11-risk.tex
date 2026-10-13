@@ -1,0 +1,30 @@
+\section{风险分析与应对}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{2.4cm}YY}
+\toprule
+风险 & 具体表现 & 应对措施 \\ \midrule
+市场认知 & 门店习惯人工批改或按次检测，对过程记录的价值认识不足 & 以试听过程报告作为主要销售手段，使门店在一节课内看到效果；提供 14 天免费试用，降低决策门槛 \\
+续费率偏低 & 门店使用频率低，学期末流失 & 客户成功团队按学期开展复盘；通过家长成长报告增加家长侧使用；过程数据随使用积累，提高客户迁移成本 \\
+AI 服务波动 & 模型服务商调整价格或接口故障 & 已接入多家供应商并支持自动切换，每次调用均有记录；第 3 年 AI 成本占收入的 \nAiShareRevC\%，单价上涨至 10 倍时毛利率为 \nAiTenGM\% \\
+数据安全与隐私 & 涉及未成年人写作数据 & 按角色和课程归属进行权限校验；密钥仅保存在服务器私有配置中；遵守《生成式人工智能服务管理暂行办法》和未成年人保护相关规定，数据仅用于教学服务 \\
+误判争议 & 风险提示被当作最终结论 & 风险提示仅作为参考，学生可通过补充提问进行说明，最终由教师判定，判定记录全程留存 \\
+同类竞争 & 检测平台或 SaaS 厂商推出类似功能 & 在西南地区率先形成门店规模和数据积累；与教培 SaaS 厂商以合作为主 \\
+政策变化 & 校外培训监管趋严 & 客户覆盖高校课程和非学科类写作培训，结构较为分散；年度预收款按资金监管要求执行 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=0.95cm,y=0.8cm]
+\fill[jxlight] (0,0) rectangle (3,3); \fill[jxorange!25] (3,0) rectangle (6,3);
+\fill[jxorange!25] (0,3) rectangle (3,6); \fill[jxred!25] (3,3) rectangle (6,6);
+\draw[-{Stealth},jxgray] (0,0)--(6.3,0) node[right,font=\small]{影响};
+\draw[-{Stealth},jxgray] (0,0)--(0,6.3) node[above,font=\small]{可能性};
+\foreach \x/\y/\t in {4.4/4.3/市场认知,3.8/3.4/续费率偏低,1.6/3.6/AI 服务波动,4.8/1.5/数据安全与隐私,2.2/2.2/误判争议,3.6/2.0/同类竞争,4.9/0.7/政策变化}{
+  \fill[jxgreen] (\x,\y) circle (0.12); \node[right,font=\footnotesize,text=jxgreen] at (\x+0.1,\y) {\t};}
+\end{tikzpicture}
+\caption{风险矩阵（团队评估）}
+\end{figure}
+\clearpage

@@ -1,0 +1,28 @@
+{
+  "mode": "teacher",
+  "timestamp": "2026-10-11T01:19:58.739144",
+  "checks": [
+    {
+      "check": "analysis",
+      "submissionId": "2",
+      "analysisStatus": "DONE",
+      "state": "UNDER_REVIEW"
+    },
+    {
+      "check": "teacher_live_model",
+      "eventTypes": [
+        "done",
+        "meta",
+        "token"
+      ],
+      "outputChars": 123,
+      "callId": "1",
+      "passed": true
+    },
+    {
+      "check": "validation_questions",
+      "count": 0,
+      "note": "Real model did not produce a qualifying style risk; no outcome was fabricated."
+    }
+  ]
+}

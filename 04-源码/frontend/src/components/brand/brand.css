@@ -1,0 +1,7 @@
+.jx-brand { display: inline-flex; align-items: center; gap: 11px; color: var(--forest); flex-shrink: 0; }
+.jx-brand--inverse { color: var(--lime); }
+.jx-brand__mark { flex-shrink: 0; }
+.jx-brand__wordmark { color: var(--ink); font-size: 23px; font-weight: 600; letter-spacing: 3px; line-height: 1.1; }
+.jx-brand--inverse .jx-brand__wordmark { color: var(--paper); }
+.jx-brand__wordmark > span { display: block; margin-top: 6px; font: 9px var(--font-mono); letter-spacing: 3px; opacity: .65; }
+.jx-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

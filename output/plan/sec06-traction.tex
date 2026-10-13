@@ -1,0 +1,50 @@
+\section{项目进展}
+
+\subsection{开发与部署验证}
+\begin{center}
+\begin{minipage}[t]{0.235\linewidth}\kpi{205 项}{后端回归测试}{全部通过}\end{minipage}\hfill
+\begin{minipage}[t]{0.235\linewidth}\kpi{11 项}{业务流程测试}{公网环境全部通过}\end{minipage}\hfill
+\begin{minipage}[t]{0.235\linewidth}\kpi{72 个}{前端资源校验}{与发布包一致}\end{minipage}\hfill
+\begin{minipage}[t]{0.235\linewidth}\kpi{2 轮}{公网部署}{均通过验收}\end{minipage}
+\end{center}
+
+迹学于 2026 年 5 月获计算机设计大赛省级奖项，2026 年 10 月完成可靠性改造和两轮公网部署，验证情况如下：
+\begin{itemize}
+  \item \textbf{自动化测试}：205 项后端测试、20 项前端测试、生产构建和代码规范检查全部通过，测试内容包括数据库事务下的并发处理、任务接管、失败回滚，以及 AI 调用与作业提交的互斥控制。
+  \item \textbf{业务流程测试}：在公网服务器上使用测试账号完成 11 项业务流程测试，包括并发开始任务、过期版本保存、伪造来源、跨账号访问、提交与分析、提交后数据锁定、退回重交、教师终审、重新审核和重新开放。
+  \item \textbf{数据持久化}：后端服务重启后，账号、正文和修订轮次完整保留，重启后的 5 项公网检查全部通过。
+  \item \textbf{AI 调用}：教师端流式解读返回完整内容；主、备通道不可用时，文风判断自动切换至其他可用模型，分析结果正常发布。
+  \item \textbf{多终端适配}：390、628、1280 像素三种宽度下页面显示正常，浏览器控制台无警告和错误。
+\end{itemize}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[jxgray,line width=1pt] (0,0) -- (15,0);
+\foreach \x/\d/\t/\c in {0.8/{2026.5}/{计算机设计大赛\\省级奖项}/jxgreen, 4.4/{2026.10.11}/{可靠性改造完成\\205 项测试通过}/jxmid, 8.0/{2026.10.11}/{第 1 轮公网部署\\11 项流程测试通过}/jxmid, 11.4/{2026.10.11}/{第 2 轮公网部署\\多端适配通过}/jxmid, 14.4/{2026.11}/{开始门店销售}/jxorange}{
+  \fill[\c] (\x,0) circle (0.16);
+  \node[above=0.25cm,font=\footnotesize\bfseries,text=\c] at (\x,0) {\d};
+  \node[below=0.25cm,font=\footnotesize,align=center,text=jxgreen] at (\x,0) {\t};
+}
+\end{tikzpicture}
+\caption{项目里程碑}
+\end{figure}
+
+\subsection{客户拓展}
+\begin{itemize}
+  \item \textbf{教培机构}：已与两家写作类教培机构建立联系，完成访谈和产品演示。机构最关注的功能是试听课后即时生成的过程报告和学期成长数据。
+  \item \textbf{高校课程}：已与西南大学计算机与信息科学学院、马克思主义学院的多门课程建立联系，在课程论文和写作任务中开展试用。任课教师对 AI 使用场景管理和使用声明自动比对功能评价较高，认为这为规范学生使用 AI 提供了可操作的手段。
+\end{itemize}
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{3.3cm}Y}
+\toprule
+项目 & 当前运行数据 \\ \midrule
+服务器 & 2 核 2G、40GB 云服务器，每月约 \simv{\nPiServer{} 元} \\
+每月 AI 调用量 & 约 \simv{\nPiCalls{} 次}，约 \simv{\nPiTokens{} 万 token} \\
+每月 AI 费用 & 约 \simv{\nPiAiCost{} 元}，每次调用约 \simv{\nPiPerCall{} 分} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+按当前运行数据测算，每名学员每月的 AI 成本低于 1 元，订阅收费可保持较高毛利率。
+\clearpage

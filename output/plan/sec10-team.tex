@@ -1,0 +1,56 @@
+\section{团队与资金}
+
+\subsection{核心团队}
+迹学核心团队共 5 人，项目于 2026 年 5 月获计算机设计大赛省级奖项。团队自主完成了产品设计、前后端开发、分析引擎、可靠性改造和公网部署。
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{>{\bfseries\leavevmode\color{jxgreen}}p{2.2cm}p{2.8cm}p{3.6cm}Y}
+\toprule
+成员 & 专业/年级 & 分工 & 相关经历 \\ \midrule
+\simv{成员 A} & \simv{计算机科学与技术} & 项目负责人、产品与商业 & \simv{统筹产品规划与客户访谈} \\
+\simv{成员 B} & \simv{软件工程} & 后端与分析引擎 & \simv{负责规则引擎与分析可靠性} \\
+\simv{成员 C} & \simv{软件工程} & 前端与交互设计 & \simv{负责写作编辑器与多端适配} \\
+\simv{成员 D} & \simv{人工智能} & AI 路由与模型评估 & \simv{负责多模型接入与文风判断} \\
+\simv{成员 E} & \simv{市场营销} & 市场拓展与客户成功 & \simv{负责门店与高校课程对接} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{组织规划}
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\begin{axis}[jx,ybar stacked,height=5cm,width=0.6\linewidth,ymin=0,bar width=24pt,
+  xtick={1,2,3},xticklabels={第 1 年,第 2 年,第 3 年},ylabel={人},legend style={at={(1.03,0.5)},anchor=west},enlarge x limits=0.3,
+  nodes near coords,nodes near coords style={font=\scriptsize,text=white}]
+\addplot[fill=jxgreen,draw=none] coordinates {(1,3)(2,3)(3,4)};
+\addplot[fill=jxorange,draw=none] coordinates {(1,1)(2,2)(3,3)};
+\addplot[fill=jxmid,draw=none] coordinates {(1,1)(2,2)(3,2)};
+\legend{研发,销售,客户成功与运营}
+\end{axis}
+\end{tikzpicture}
+\caption{团队人数规划（\nHeadA{} 人 → \nHeadC{} 人）}
+\end{figure}
+
+\subsection{融资计划}
+第 1 年使用 \nSeed{} 万元启动资金开展门店拓展，资金来源为团队自筹、竞赛奖金和高校创业扶持。计划于 2027 年 8 月完成 \nAngel{} 万元天使轮融资，出让 10\% 股权。
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}
+\def\R{2.1}
+\def\slice#1#2#3#4{\fill[#3] (0,0) -- (#1:\R) arc (#1:#2:\R) -- cycle; \node[font=\footnotesize,text=white] at ({(#1+#2)/2}:1.35) {#4};}
+\slice{90}{-36}{jxgreen}{\nUseRnd\%}
+\slice{-36}{-144}{jxmid}{\nUseMkt\%}
+\slice{-144}{-216}{jxorange}{\nUseOps\%}
+\slice{-216}{-270}{jxgray}{\nUseReserve\%}
+\fill[white] (0,0) circle (0.75); \node[font=\small\bfseries,text=jxgreen] at (0,0) {\nAngel{} 万};
+\node[anchor=west,font=\small,align=left] at (3,0) {
+  \textcolor{jxgreen}{\rule{8pt}{8pt}}\ 产品研发 \nUseRndAmt{} 万元：家长端、机构多租户、移动端\\[3pt]
+  \textcolor{jxmid}{\rule{8pt}{8pt}}\ 市场与渠道 \nUseMktAmt{} 万元：西南地区市场拓展与渠道合作\\[3pt]
+  \textcolor{jxorange}{\rule{8pt}{8pt}}\ 客户成功与运营 \nUseOpsAmt{} 万元：实施培训与续费服务\\[3pt]
+  \textcolor{jxgray}{\rule{8pt}{8pt}}\ 风险储备 \nUseReserveAmt{} 万元：约 3 个月固定支出};
+\end{tikzpicture}
+\caption{天使轮资金用途}
+\end{figure}
+融资后，测算期内现金余额始终为正，第 3 年末现金余额 \nCashEndC{} 万元，可支持下一阶段向其他地区拓展。
+\clearpage

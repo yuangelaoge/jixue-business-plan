@@ -1,0 +1,29 @@
+\section{项目概要}
+\begingroup\setlength{\parskip}{0.2em}\linespread{1.28}\selectfont
+\ctexset{subsection/beforeskip=0.5em,subsection/afterskip=0.3em}
+
+\begin{keybox}[项目定位]
+迹学是面向写作类教培机构的写作过程记录与经营服务平台。系统在学生写作时记录键入、粘贴、引用和 AI 使用情况，形成可回放的过程记录。门店按学员数订阅，将这些记录用于试听转化、教学交付、家长沟通和续费；高校写作课程用它规范 AI 使用，减少检测误判引起的争议。
+\end{keybox}
+
+\subsection{市场机会}
+生成式 AI 普及以后，一篇完整的作文已经不能说明学生具备相应的写作能力。国内主流 AIGC 检测按千字或按篇收费，在交稿前做一次性筛查，结果争议较大：同一文本在不同平台的检测结果可能相差 50\% 以上，朱自清的散文曾被判出 62.88\% 的 AI 疑似率。用户只在交稿前使用，平台与用户之间没有持续的服务关系。写作类教培机构面临的是另一类问题：老学员年续报率均值为 57.2\%，家长普遍反映看不到课程效果。两类需求的解决办法相同，都需要完整记录写作过程，并能向第三方出示。
+
+\subsection{产品与验证}
+迹学已开发完成并在公网运行。学生端提供在线写作、自动保存、版本快照、受控 AI 助手和课程资料检索，系统同步记录键入、粘贴、引用与 AI 调用。作业提交后，分析引擎依据 6 类过程规则和文风模型生成风险提示与补充提问。教师端提供过程复核、同任务相似度比对、AI 辅助解读和学情报表。系统前后端代码约 3 万行，已通过 205 项后端测试和两轮公网部署验证，项目获 2026 年计算机设计大赛省级奖项。
+
+\subsection{商业模式}
+迹学将按次检测改为按学员订阅。门店每年支付基础费 \nBaseFee{} 元，另按每名学员每月 \nPriceSeat{} 元计费，年付优惠 \nDiscount\%。以 \nStSeats{} 名付费学员计，门店年支出 \nStContract{} 元。按续费率和试听转化率各提高 \nStRenewUp{} 个百分点测算，门店年增收约 \nStGain{} 元，约为订阅费用的 \nStROI{} 倍。客户关系由单次交易转为按学期持续的服务。
+
+\begin{center}\renewcommand{\kpifont}{\fontsize{16}{19}\selectfont}\renewcommand{\kpiheight}{1.9cm}
+\begin{minipage}[t]{0.235\linewidth}\kpi{\nStoresC{} 家}{第 3 年在网门店}{西南市场渗透 \nSomShare\%}\end{minipage}\hfill
+\begin{minipage}[t]{0.235\linewidth}\kpi{\nRevC{} 万}{第 3 年收入}{三年 \nRevA{} → \nRevC{} 万元}\end{minipage}\hfill
+\begin{minipage}[t]{0.235\linewidth}\kpi{\nGMC\%}{第 3 年毛利率}{AI 成本占收入 \nAiShareRevC\%}\end{minipage}\hfill
+\begin{minipage}[t]{0.235\linewidth}\kpi{\nLTVCAC{} 倍}{LTV / CAC}{回本 \nPayback{} 个月}\end{minipage}
+\end{center}
+
+\subsection{财务与融资}
+财务测算期为 36 个月。月度利润自第 \nBreakEven{} 个月起持续为正，第 3 年净利润 \nProfitC{} 万元。本轮计划融资 \nAngel{} 万元，出让 10\% 股权，资金用于家长端与机构多租户开发、西南地区渠道建设和客户成功团队。
+
+\endgroup
+\clearpage
