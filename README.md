@@ -1,5 +1,9 @@
 <div align="center">
 
+<p>
+  <img src="03-产品截图/logo.png" width="128" height="128" alt="迹学 JIXUE Logo" />
+</p>
+
 <h1>迹学 · JIXUE</h1>
 
 <p>
