@@ -1,17 +1,17 @@
 <div align="center">
 
 <p>
-  <img src="03-产品截图/logo.png" width="128" height="128" alt="迹学 JIXUE Logo" />
+  <img src="03-产品截图/logo.png" width="128" height="128" alt="JIXUE Logo" />
 </p>
 
-<h1>迹学 · JIXUE</h1>
+<h1>JIXUE (迹学)</h1>
 
 <p>
-  <strong>简体中文</strong> &nbsp;|&nbsp; <a href="README_EN.md">English</a>
+  <strong>English</strong> &nbsp;|&nbsp; <a href="README_ZH.md">简体中文</a>
 </p>
 
 <p>
-  <strong>让思考，有迹可循 — 过程化合规写作记录与教培机构经营服务平台</strong>
+  <strong>Traceable Process-Based Compliant Writing &amp; Education Operations Platform</strong>
 </p>
 
 <p>
@@ -19,157 +19,155 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/🏆%20经管杯-一等奖%20(第3名%20%2F%20140支队伍)-D97706?style=for-the-badge" alt="经管杯一等奖" />
-  <img src="https://img.shields.io/badge/🏆%202026%20全国计算机设计大赛-省级奖项-B45309?style=for-the-badge" alt="2026 全国计算机设计大赛省级奖项" />
+  <img src="https://img.shields.io/badge/🏆%20Jingguan%20Cup-First%20Prize%20(3rd%20%2F%20140%20Teams)-D97706?style=for-the-badge" alt="First Prize" />
+  <img src="https://img.shields.io/badge/🏆%202026%20China%20Collegiate%20Computing%20Contest-Provincial%20Award-B45309?style=for-the-badge" alt="Provincial Award" />
 </p>
 
 <p>
-  <a href="http://42.121.118.102"><img src="https://img.shields.io/badge/🌐%20在线官网与交互实验室-42.121.118.102-10B981?style=flat-square" alt="在线官网" /></a>
-  <a href="http://42.121.118.102/login"><img src="https://img.shields.io/badge/🚀%20在线系统实机入口-登录体验-0EA5E9?style=flat-square" alt="在线系统" /></a>
+  <a href="http://42.121.118.102"><img src="https://img.shields.io/badge/🌐%20Live%20Site%20%26%20Interactive%20Lab-42.121.118.102-10B981?style=flat-square" alt="Live Website" /></a>
+  <a href="http://42.121.118.102/login"><img src="https://img.shields.io/badge/🚀%20Live%20System-Login%20Demo-0EA5E9?style=flat-square" alt="Live System" /></a>
   <img src="https://img.shields.io/badge/Frontend-React%2018%20%7C%20TypeScript%20%7C%20Tiptap-61DAFB?style=flat-square&logo=react&logoColor=black" alt="Frontend" />
   <img src="https://img.shields.io/badge/Backend-Spring%20Boot%203%20%7C%20Java%2017-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Backend" />
   <img src="https://img.shields.io/badge/Data-PostgreSQL%20%7C%20Redis%20%7C%20Flyway-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="Database" />
 </p>
 
 <p>
-  <a href="#-荣誉奖项与落地验证">荣誉奖项</a> •
-  <a href="#-在线体验">在线体验</a> •
-  <a href="#-范式革新">范式革新</a> •
-  <a href="#-核心引擎与技术架构">核心引擎</a> •
-  <a href="#-产品实景">产品实景</a> •
-  <a href="#-仓库目录">仓库目录</a>
+  <a href="#-awards--validation">Awards &amp; Validation</a> •
+  <a href="#-live-demo">Live Demo</a> •
+  <a href="#-paradigm-shift">Paradigm Shift</a> •
+  <a href="#-core-engine--architecture">Architecture</a> •
+  <a href="#-screenshots">Screenshots</a> •
+  <a href="#-repository-layout">Layout</a>
 </p>
 
 </div>
 
 ---
 
-## 🏆 荣誉奖项与落地验证
+## 🏆 Awards &amp; Validation
 
 > [!IMPORTANT]
-> **项目已斩获两项重要学科与创新竞赛奖项，并完成公网双轮验收与高校多门课程真实落地试用：**
+> **Awarded in two academic &amp; innovation competitions and validated across two public-network deployment rounds plus live university course pilots:**
 >
-> - 🥇 **经管杯一等奖** — 从 **140 支**参赛队伍中脱颖而出，斩获 **第 3 名**
-> - 🏅 **2026 全国计算机设计大赛省级奖项** — 全栈自研系统核心能力获省级评审认可
+> - 🥇 **Jingguan Cup — First Prize** (Ranked **3rd out of 140** teams)
+> - 🏅 **2026 China Collegiate Computing Contest — Provincial Award**
 
-| 验证维度 | 实测结果 |
+| Dimension | Verified Results |
 | :--- | :--- |
-| **自动化质量验证** | **205 项**后端回归测试全通过 · **20 项**前端自动化测试全通过 · **11 项**公网业务全链路闭环通过 |
-| **高可用与多端适配** | **120ms** 多模型无感容灾切换 · **390px–1920px** 手机 / 平板 / 桌面三端自适应 · Flyway `V1–V7` 25 张表 |
-| **真实教学落地** | 已在**西南大学多门课程**投入实战试用，完成学生端、教师端与管理端全流程闭环 |
+| **Automated Testing** | **205** backend regression tests passing · **20** frontend automated tests passing · **11** end-to-end public-network checks passing |
+| **Reliability &amp; Responsive UI** | **120ms** multi-model automatic failover · **390px–1920px** mobile/tablet/desktop layout · Flyway `V1–V7` (25 tables) |
+| **Real Classroom Pilot** | Deployed in **multiple Southwest University courses** across Student, Teacher, and Admin workflows |
 
 ---
 
-## 🌐 在线体验
+## 🌐 Live Demo
 
-项目已部署公网运行，欢迎直接访问在线展示站与实机系统亲手验证每一处细节：
-
-| 入口 | 地址 | 亮点体验 |
+| Entry | URL | Highlights |
 | :--- | :--- | :--- |
-| **品牌官网与交互实验室** | [http://42.121.118.102](http://42.121.118.102) | 新旧范式拖动对比 · 实时写作轨迹仪与打字沙盒 · 6 阶段引擎与多模型容灾演练 · 门店 ROI 实时推演台 |
-| **在线系统实机入口** | [http://42.121.118.102/login](http://42.121.118.102/login) | 支持 **学生端**（沉浸写作与留痕）、**教师端**（过程复核与七维学情驾驶舱）、**管理端**（课程与权限管理） |
+| **Showcase &amp; Interactive Lab** | [http://42.121.118.102](http://42.121.118.102) | Paradigm slider comparison · Live writing trace sandbox · 6-stage pipeline &amp; multi-model failover simulator · ROI calculator |
+| **Live Application Login** | [http://42.121.118.102/login](http://42.121.118.102/login) | **Student** (focused writing + process trace), **Teacher** (process review + 7-dimension analytics), **Admin** (courses &amp; RBAC) |
 
 ---
 
-## 💡 范式革新
+## 💡 Paradigm Shift
 
-告别易误判的事后概率查重。迹学在写作的每一秒无感记录键入、删改、版本快照、资料引用与受控 AI 调用，沉淀可回放、可溯源的**过程信用档案**，实现从 **「按次检测」到「过程信用订阅」** 的商业模式升级：
+Instead of error-prone post-hoc AI probability detectors, JIXUE silently records typing cadence, edits, version snapshots, citations, and teacher-controlled AI assistance every 2 seconds to build a replayable **writing process record**:
 
-| 对比维度 | 传统事后 AIGC 查重 | **迹学 JIXUE 全程过程记录** |
+| Dimension | Post-Hoc AIGC Detection | **JIXUE Process Recording** |
 | :--- | :--- | :--- |
-| **判定依据** | 仅看终稿文本，输出易争议的概率分 | 每 **2 秒**无感留痕，保留完整修订轨迹、版本快照与句子级偏移映射 |
-| **价值主张** | 「抓问题」（对抗式筛查，易误伤原创） | **「证明努力」**（建设式举证，教师掌握最终裁决权，绝不自动定罪） |
-| **AI 使用治理** | 一刀切禁用或盲猜 | 区分**教师受控 AI 辅助**（提纲 / 结构 / 润色 / 改写 / 摘要）与异常突发粘贴，自动交叉核验 AI 声明 |
-| **商业与三方价值** | 按字数按次收费，用完即走 | **按学员周期订阅**：机构试听促签与续费有抓手 · 学生自证原创 · 家长/高校获得可信成长记录 |
+| **Evidence** | Final text only; controversial probability score | Silent **2-second** snapshots, full revision trail, and sentence-level character offset mapping |
+| **Philosophy** | Adversarial screening (high false-positive risk) | **Constructive proof of effort** — teachers hold final judgment; zero automatic accusations |
+| **AI Governance** | Blanket ban or guesswork | Separates **controlled AI assistance** (outline / structure / polish / rewrite / summary) from sudden pastes and cross-checks declarations |
+| **Business Model** | Pay-per-check transactional usage | **Per-student subscription**: trial conversion reports, verifiable originality, and transparent learning archives |
 
 ```mermaid
 flowchart LR
-    A["🎯 试听转化<br/>当场生成试听作文过程报告"] --> B["✍️ 教学交付<br/>2 秒无感留痕 + 6 维规则复核 + AI 辅助批改"]
-    B --> C["📈 家校透明<br/>可视化写作轨迹与成长档案"]
-    C --> D["🔁 续费与转介绍<br/>学期成长数据驱动复购裂变"]
+    A["🎯 Trial Conversion<br/>Instant Process Report"] --> B["✍️ Teaching Delivery<br/>2s Trace + 6 Rules + AI Review"]
+    B --> C["📈 Family-School Trust<br/>Visual Writing Growth Archive"]
+    C --> D["🔁 Renewal &amp; Referrals<br/>Term Data Drives Retention"]
 ```
 
 ---
 
-## ⚙️ 核心引擎与技术架构
+## ⚙️ Core Engine &amp; Architecture
 
-### 6 阶段持久化分析流水线
+### 6-Stage Persistent Analysis Pipeline
 
 ```mermaid
 flowchart LR
-    S1["01 持久化队列<br/>PostgreSQL + 事务锁"] --> S2["02 数据组装<br/>事件流 + Myers Diff 快照"]
-    S2 --> S3["03 6 类规则评估<br/>jieba + 8 字符指纹聚类"]
-    S3 --> S4["04 句子级定位<br/>字符偏移精准映射"]
-    S4 --> S5["05 智能追问生成<br/>多模型文风与风险研判"]
-    S5 --> S6["06 原子结果发布<br/>乐观锁 + 幂等接口"]
+    S1["01 Persistent Queue<br/>PostgreSQL + Row Lock"] --> S2["02 Bundle Assembly<br/>Event Stream + Myers Diff"]
+    S2 --> S3["03 6-Rule Evaluation<br/>jieba + 8-Char Fingerprints"]
+    S3 --> S4["04 Sentence Localization<br/>Exact Offset Mapping"]
+    S4 --> S5["05 Guided Follow-Up<br/>Multi-Model Style &amp; Risk Analysis"]
+    S5 --> S6["06 Atomic Publish<br/>Optimistic Lock + Idempotency"]
 ```
 
-### 6 类可解释过程规则矩阵
+### 6 Explainable Process Rules
 
-| 规则编号 | 评估维度 | 权重 | 核心作用 |
+| Rule ID | Dimension | Weight | Purpose |
 | :---: | :--- | :---: | :--- |
-| **R-01** | 短时激增 | `0.26` | 识别短时间异常大段文本注入与非自然输入脉冲 |
-| **R-02** | 截止突击 | `0.16` | 识别临近截止时间的集中突击成稿行为 |
-| **R-03** | 版本跳变 | `0.14` | 基于快照 Diff 与 Levenshtein 编辑率识别断层式结构跳变 |
-| **R-04** | AI / 粘贴少改 | `0.18` | 跟踪外部粘贴及受控 AI 输出后的二次消化与改写比例 |
-| **R-05** | 声明不符 | `0.14` | 将学生提交的 AI 使用声明与后台真实调用日志交叉核验 |
-| **R-06** | 风格突变 | `0.12` | 结合同任务 8 字符指纹与文风特征识别段落级风格异常 |
+| **R-01** | Short-Window Surge | `0.26` | Detects abrupt large-block text injection spikes |
+| **R-02** | Deadline Rush | `0.16` | Detects concentrated last-minute submission bursts |
+| **R-03** | Version Jump | `0.14` | Measures structural discontinuities via snapshot Diff &amp; Levenshtein edit ratio |
+| **R-04** | Low-Edit Paste / AI | `0.18` | Tracks how much pasted or AI-assisted text was actually revised |
+| **R-05** | Declaration Mismatch | `0.14` | Cross-checks student AI usage declarations against server-side call logs |
+| **R-06** | Style Shift | `0.12` | Detects paragraph-level stylistic shifts using 8-char fingerprints |
 
-### 全栈技术栈与多模型容灾
+### Tech Stack &amp; Multi-Model Failover
 
-| 层级 | 技术选型 |
+| Layer | Technologies |
 | :--- | :--- |
-| **前端应用** | React 18 · TypeScript · Vite · Ant Design 5 · Tiptap 富文本编辑器 · ECharts |
-| **后端服务** | Spring Boot 3 · Java 17 · PostgreSQL · Redis · Flyway 数据库迁移 |
-| **AI 网关与容灾** | 主通道 + 备道 **120ms 无感故障切换**（DeepSeek / SiliconFlow 容灾切换 + 讯飞星火 MaaS 教师解读专线） |
-| **部署运维** | Ubuntu / Debian · Nginx 同域反向代理 · systemd 守护托管 |
+| **Frontend** | React 18 · TypeScript · Vite · Ant Design 5 · Tiptap Editor · ECharts |
+| **Backend** | Spring Boot 3 · Java 17 · PostgreSQL · Redis · Flyway |
+| **AI Gateway** | Primary + backup **120ms failover** (DeepSeek / SiliconFlow + iFlytek Spark MaaS teacher analysis) |
+| **Deployment** | Ubuntu / Debian · Nginx reverse proxy · systemd services |
 
 ---
 
-## 🖼️ 产品实景
+## 🖼️ Screenshots
 
-以下截图均采集自公网运行环境（点击可放大查看原图，原图位于 [`03-产品截图/`](03-产品截图)）：
+Captured from the live production environment (full-resolution originals in [`03-产品截图/`](03-产品截图)):
 
 <table>
   <tr>
-    <th width="33%">平台首页</th>
-    <th width="33%">学生端 · 个人工作台</th>
-    <th width="33%">学生端 · 沉浸写作空间</th>
+    <th width="33%">Homepage</th>
+    <th width="33%">Student · Dashboard</th>
+    <th width="33%">Student · Writing Space</th>
   </tr>
   <tr>
-    <td><a href="03-产品截图/01-首页.jpg"><img src="03-产品截图/01-首页.jpg" alt="迹学首页" width="100%" /></a></td>
-    <td><a href="03-产品截图/02-学生端工作台.jpg"><img src="03-产品截图/02-学生端工作台.jpg" alt="学生端工作台" width="100%" /></a></td>
-    <td><a href="03-产品截图/03-学生端写作空间.jpg"><img src="03-产品截图/03-学生端写作空间.jpg" alt="学生端写作空间" width="100%" /></a></td>
+    <td><a href="03-产品截图/01-首页.jpg"><img src="03-产品截图/01-首页.jpg" alt="Homepage" width="100%" /></a></td>
+    <td><a href="03-产品截图/02-学生端工作台.jpg"><img src="03-产品截图/02-学生端工作台.jpg" alt="Student Dashboard" width="100%" /></a></td>
+    <td><a href="03-产品截图/03-学生端写作空间.jpg"><img src="03-产品截图/03-学生端写作空间.jpg" alt="Writing Space" width="100%" /></a></td>
   </tr>
   <tr>
-    <th>教师端 · 过程复核台</th>
-    <th>教师端 · 学情驾驶舱</th>
-    <th>管理端 · 课程管理</th>
+    <th>Teacher · Process Review</th>
+    <th>Teacher · Analytics</th>
+    <th>Admin · Course Management</th>
   </tr>
   <tr>
-    <td><a href="03-产品截图/04-教师端过程复核.jpg"><img src="03-产品截图/04-教师端过程复核.jpg" alt="教师端过程复核" width="100%" /></a></td>
-    <td><a href="03-产品截图/05-教师端学情报表.jpg"><img src="03-产品截图/05-教师端学情报表.jpg" alt="教师端学情报表" width="100%" /></a></td>
-    <td><a href="03-产品截图/06-管理端课程管理.jpg"><img src="03-产品截图/06-管理端课程管理.jpg" alt="管理端课程管理" width="100%" /></a></td>
+    <td><a href="03-产品截图/04-教师端过程复核.jpg"><img src="03-产品截图/04-教师端过程复核.jpg" alt="Process Review" width="100%" /></a></td>
+    <td><a href="03-产品截图/05-教师端学情报表.jpg"><img src="03-产品截图/05-教师端学情报表.jpg" alt="Analytics" width="100%" /></a></td>
+    <td><a href="03-产品截图/06-管理端课程管理.jpg"><img src="03-产品截图/06-管理端课程管理.jpg" alt="Course Management" width="100%" /></a></td>
   </tr>
 </table>
 
 ---
 
-## 📂 仓库目录
+## 📂 Repository Layout
 
-| 目录 | 内容说明 |
+| Directory | Contents |
 | :--- | :--- |
-| [`01-项目说明/`](01-项目说明) | 系统架构说明、本地真实验证指南、公网单机部署手册、提交流程与分析恢复机制文档 |
-| [`02-验证记录/`](02-验证记录) | 可靠性改造循环记录及两轮公网部署实测报告与 JSON 校验结果 |
-| [`03-产品截图/`](03-产品截图) | 6 张生产环境核心界面截图及写作页 `390 / 628 / 1280px` 多端响应式截屏 |
-| [`04-源码/`](04-源码) | 前端 React/TypeScript 源码、后端 Spring Boot 3 Java 源码与 Flyway 数据库迁移脚本 |
-| [`output/`](output) | 商业测算模型脚本、参数假设与调研分析材料 |
+| [`01-项目说明/`](01-项目说明) | Architecture docs, local validation guide, deployment manual, submission workflow &amp; analysis recovery |
+| [`02-验证记录/`](02-验证记录) | Reliability loop logs and two rounds of public-network verification reports |
+| [`03-产品截图/`](03-产品截图) | 6 production screenshots plus `390 / 628 / 1280px` responsive captures |
+| [`04-源码/`](04-源码) | React/TypeScript frontend, Spring Boot 3 Java backend, and Flyway SQL migrations |
+| [`output/`](output) | Financial model scripts, assumptions, and market research materials |
 
 > [!TIP]
-> 如需在本地运行或部署系统，请查阅 [`01-项目说明/README.md`](01-项目说明/README.md) 与 [`01-项目说明/deployment.md`](01-项目说明/deployment.md)。
+> For local development and server deployment instructions, see [`01-项目说明/README.md`](01-项目说明/README.md) and [`01-项目说明/deployment.md`](01-项目说明/deployment.md).
 
 ---
 
 <div align="center">
-  <sub>西南大学跨学科全栈研发团队 · <strong>迹学 JIXUE</strong> · 让每一份真实思考，都被清晰看见</sub>
+  <sub>Southwest University Interdisciplinary Full-Stack Team · <strong>JIXUE</strong> · Making Every Real Thought Traceable</sub>
 </div>
