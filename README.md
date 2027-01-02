@@ -7,6 +7,10 @@
 <h1>迹学 · JIXUE</h1>
 
 <p>
+  <strong>简体中文</strong> &nbsp;|&nbsp; <a href="README_EN.md">English</a>
+</p>
+
+<p>
   <strong>让思考，有迹可循 — 过程化合规写作记录与教培机构经营服务平台</strong>
 </p>
 
